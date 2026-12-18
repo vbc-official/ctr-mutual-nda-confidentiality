@@ -1,0 +1,17 @@
+{
+  "name": "ctr-mutual-nda-confidentiality",
+  "displayName": "Soạn thảo Thỏa thuận bảo mật thông tin hai chiều (Mutual NDA)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-mutual-nda-confidentiality",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Thỏa thuận bảo mật thông tin hai chiều (Mutual NDA) - Thỏa thuận bảo mật thông tin hai chiều (Mutual Non-Disclosure Agreement - NDA) trước khi đàm | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-mutual-nda-confidentiality cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-mutual-nda-confidentiality"
+  ]
+}
